@@ -1,0 +1,11 @@
+{
+  "platform_id": "ACCT123",
+  "trade": {
+    "account": "****6789",
+    "security": "ABC123",
+    "type": "B",
+    "amount": 100000.0,
+    "timestamp": "2025-08-04T21:15:33"
+  }
+}
+

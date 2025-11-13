@@ -1,0 +1,48 @@
+[
+  {
+    "trade_id": "T12345",
+    "account_number": "123456789",
+    "security_id": "ABC123",
+    "trade_type": "Buy",
+    "amount": 100000,
+    "timestamp": "2025-08-04T21:15:33",
+    "platform_id": "ACCT123"
+  },
+  {
+    "trade_id": "T12346",
+    "account_number": "987654321",
+    "security_id": "XYZ456",
+    "trade_type": "Sell",
+    "amount": 50000,
+    "timestamp": "2025-08-04T21:16:00",
+    "platform_id": "ACCT456"
+  },
+  {
+    "trade_id": "T12347",
+    "account_number": "555555555",
+    "security_id": "DEF789",
+    "trade_type": "Buy",
+    "amount": 75000,
+    "timestamp": "2025-08-04T21:17:30",
+    "platform_id": "ACCT789"
+  },
+  {
+    "trade_id": "T12348",
+    "account_number": "111111111",
+    "security_id": "GHI012",
+    "trade_type": "Sell",
+    "amount": 120000,
+    "timestamp": "2025-08-04T21:18:45",
+    "platform_id": "ACCT012"
+  },
+  {
+    "trade_id": "T12349",
+    "account_number": "222222222",
+    "security_id": "JKL345",
+    "trade_type": "Buy",
+    "amount": 200000,
+    "timestamp": "2025-08-04T21:19:00",
+    "platform_id": "ACCT345"
+  }
+]
+

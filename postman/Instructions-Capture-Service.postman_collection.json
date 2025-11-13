@@ -1,0 +1,104 @@
+{
+  "info": {
+    "name": "Instructions Capture Service",
+    "description": "Postman collection for testing the Instructions/Trades Capture Service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Upload CSV File",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "",
+              "description": "Select sample-trades.csv from sample-data folder"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/trades/upload",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "upload"]
+        }
+      }
+    },
+    {
+      "name": "Upload JSON File",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "",
+              "description": "Select sample-trades.json from sample-data folder"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/trades/upload",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades", "upload"]
+        }
+      }
+    },
+    {
+      "name": "Get All Trades",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/trades",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "trades"]
+        },
+        "description": "Get all processed trades for auditing"
+      }
+    },
+    {
+      "name": "Actuator Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/actuator/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["actuator", "health"]
+        },
+        "description": "Check application health status"
+      }
+    },
+    {
+      "name": "Swagger UI",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/swagger-ui.html",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["swagger-ui.html"]
+        },
+        "description": "View API documentation"
+      }
+    }
+  ]
+}

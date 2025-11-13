@@ -1,0 +1,11 @@
+target/
+.git/
+.gitignore
+*.md
+sample-data/
+postman/
+src/test/
+.mvn/
+mvnw
+mvnw.cmd
+

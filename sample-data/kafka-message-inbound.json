@@ -1,0 +1,10 @@
+{
+  "trade_id": "T12350",
+  "account_number": "999888777",
+  "security_id": "APP500",
+  "trade_type": "Buy",
+  "amount": 150000,
+  "timestamp": "2025-08-04T21:20:00",
+  "platform_id": "ACCT999"
+}
+
