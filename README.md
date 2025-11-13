@@ -121,14 +121,4 @@ mvn clean package -DskipTests
 docker build -t instructions-capture-service .
 docker run -p 8080:8080 -e KAFKA_BOOTSTRAP_SERVERS=host.docker.internal:9092 instructions-capture-service
 ```
-
-## Transformations
-
-| Input | Output |
-|-------|--------|
-| `account_number: "123456789"` | `account: "****6789"` |
-| `security_id: "abc123"` | `security: "ABC123"` |
-| `trade_type: "Buy"` | `type: "B"` |
-| `trade_type: "Sell"` | `type: "S"` |
-
-Security ID format: 3 letters + 3 digits (e.g., ABC123)
+**Note:** Dockerfile included but not tested (Docker not available on development machine).
